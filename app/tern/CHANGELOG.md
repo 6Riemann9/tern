@@ -15,7 +15,7 @@ versions (`src/changelog.rs`).
 
 ### Fixed
 
-- Fixed Simplified Chinese wording for failed project replace counts, disassembler jump history, native composer shortcuts and running commands
+- Simplified Chinese had misleading text for files that failed in a project replace, disassembler jump history, omp composer shortcuts and running commands
 
 ## 1.0.4
 
