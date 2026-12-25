@@ -13,6 +13,10 @@ versions (`src/changelog.rs`).
 
 ## Unreleased
 
+### Fixed
+
+- Fixed Simplified Chinese wording for failed project replace counts, disassembler jump history, native composer shortcuts and running commands
+
 ## 1.0.4
 
 ### Added
